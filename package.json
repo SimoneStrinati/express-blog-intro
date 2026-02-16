@@ -5,7 +5,6 @@
   "license": "ISC",
   "author": "Simone Strinati",
   "type": "commonjs",
-  "main": "app.js",
   "scripts": {
     "start": "node server.js",
     "watch": "node --watch server.js"
